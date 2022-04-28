@@ -1,7 +1,7 @@
 ## IMEについて
 fcitxはIMEのinterfaceで実際に日本語変換をするのはmozcやskkがおこなう．
 
-これはなに?
+以下を環境変数として設定するとIMEが使えるようになるがこれはなに?
 ```
 export DefaultImModule=fcitx
 export GTK_IM_MODULE=fcitx
