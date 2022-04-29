@@ -8,6 +8,7 @@ rendererはsystemd-networkdを使う．
 yamlで設定するが他のわけわからんformatよりかは多分マシ．
 
 `etc/netplan/01-systemd-networkd-all.yaml`を適当に変えて使う．
+もちろん`/etc/netplan/`以下に設置する．
 
 ```
 netplan try
