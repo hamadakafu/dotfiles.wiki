@@ -11,8 +11,8 @@ yamlで設定するが他のわけわからんformatよりかは多分マシ．
 
 ```
 netplan try
-netplan generate
-netplan apply
+or
+netplan generate && netplan apply
 ```
 
 # NetworkManager
