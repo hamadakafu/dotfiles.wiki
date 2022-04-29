@@ -16,7 +16,7 @@ or
 netplan generate && netplan apply
 ```
 
-wpasuppliant パッケージはなくていいので消しておく．
+wpasuppliant パッケージはsystemd-networkdを使う場合は必要．
 
 
 # NetworkManager
