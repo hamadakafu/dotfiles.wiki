@@ -16,6 +16,9 @@ or
 netplan generate && netplan apply
 ```
 
+wpasuppliant パッケージはなくていいので消しておく．
+
+
 # NetworkManager
 全部やってくれるが他との干渉があってそれを考えるのが面倒．
 なんかよくわからん
