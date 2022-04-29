@@ -1,6 +1,11 @@
 # Netplan
-rendererはsystemd-networkdを使う．
+Netplanがrendererを呼び出すだけでなーんにも考えない．
+いい感じに使えるようなinterfaceを提供するだけ．
 
+rendererはsystemd-networkdを使う．
+yamlで設定するが他のわけわからんformatよりかは多分マシ．
+`etc/netplan/01-systemd-networkd-all.yaml`を適当に変えて使う．
 
 # NetworkManager
+全部やってくれるが他との干渉があってそれを考えるのが面倒．
 なんかよくわからん
