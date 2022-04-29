@@ -4,7 +4,14 @@ Netplanがrendererを呼び出すだけでなーんにも考えない．
 
 rendererはsystemd-networkdを使う．
 yamlで設定するが他のわけわからんformatよりかは多分マシ．
+
 `etc/netplan/01-systemd-networkd-all.yaml`を適当に変えて使う．
+
+```
+netplan try
+netplan generate
+netplan apply
+```
 
 # NetworkManager
 全部やってくれるが他との干渉があってそれを考えるのが面倒．
