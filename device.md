@@ -12,20 +12,22 @@ sudo udevadm trigger # /etc/udev/hwdb.binをロード
 ```
 
 ## X11
-X11ならxkbで管理できる
-
-`/etc/default/keyboard`
+`/etc/x11/xorg.conf.d/hgeof.conf`
 ```
-# KEYBOARD CONFIGURATION FILE
+Section "InputClass"
+  Identifier "SynPS/2 Synaptics TouchPad"
+  Option "AccelSpeed" "0.7"
+EndSection
 
-# Consult the keyboard(5) manual page.
 
-XKBMODEL="pc105"
-XKBLAYOUT="us"
-XKBVARIANT=""
-XKBOPTIONS="ctrl:nocaps"
-
-BACKSPACE="guess"
+Section "InputClass"
+  Identifier "keyboard"
+  MatchIsKeyboard "on"
+  Option "XkbLayout" "us"
+  Option "XkbModel" "pc105"
+  Option "XkbVariant" ""
+  Option "XkbOptions" "ctrl:nocaps"
+EndSection
 ```
 
 ## Sway(Wayland)
