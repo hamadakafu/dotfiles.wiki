@@ -1,4 +1,6 @@
 # Netplan
+example一覧: https://netplan.io/examples/
+
 Netplanがrendererを呼び出すだけでなーんにも考えない．
 いい感じに使えるようなinterfaceを提供するだけ．
 
