@@ -11,3 +11,15 @@ Environmentに嫌なPATHの設定をしてたりする．
 
 $HOME/.config/docker/daemon.jsonでdeamonに関する設定を行う
 build kit使いたかったらそこにかく
+たまに内部のDNSがおかしかったりするのでdnsを追加しても良い
+```
+{
+  "features": {
+    "buildkit": true
+  },
+  "dns": [
+    "8.8.8.8",
+    "8.8.4.4"
+  ]
+}
+```
