@@ -9,4 +9,5 @@ Environmentに嫌なPATHの設定をしてたりする．
 
 必要なbinaryを$HOME/bin以下にinstallすること
 
-$HOME/.docker/config.jsonでdeamonに関する設定を行う
+$HOME/.config/docker/daemon.jsonでdeamonに関する設定を行う
+build kit使いたかったらそこにかく
