@@ -1,17 +1,16 @@
 # dockerのinstall
 
 rootlessのdockerのinstallはscriptで行う．
+updateする方法は再インストールするのが無難．
 
-やっていることは~/.config/systemd/以下に新しくserviceファイルを設置することと
+install scriptがすることは2つで~/.config/systemd/以下に新しくserviceファイルを設置することと必要なバイナリを~/bin/以下に設置すること．
 
-設置したserviceファイルは確認したほうがいい．
+設置したserviceファイルは確認したほうがいい，
 Environmentに嫌なPATHの設定をしてたりする．
 
-必要なbinaryを$HOME/bin以下にinstallすること
-
-$HOME/.config/docker/daemon.jsonでdeamonに関する設定を行う
-build kit使いたかったらそこにかく
-たまに内部のDNSがおかしかったりするのでdnsを追加しても良い
+$HOME/.config/docker/daemon.jsonでdeamonに関する設定を行う．
+例えばfeaturesのbuildkitを使いたかったらdaemon.jsonに指定する．
+たまに内部のDNSがおかしかったりするのでdnsを追加しても良い．
 ```
 {
   "features": {
