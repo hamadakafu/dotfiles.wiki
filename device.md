@@ -1,3 +1,6 @@
+## xremap
+いろいろ試した結果，hostでxremapを走らせてほかは何もしないのがvmとも相性いいことがわかった．
+
 ## udev
 
 `/etc/udev/hwdb.d/50-my-mod.hwdb`に頑張って書く
