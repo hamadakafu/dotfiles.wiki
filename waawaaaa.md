@@ -3,7 +3,7 @@ user毎のglobalな環境変数の設定は`~/.config/environment.d/`にて行�
 
 https://wiki.archlinux.org/title/Systemd/User#Environment_variables
 
-`~/.pam_environment`はおしまい
+`man systemd-environment-d-generator`
 
 
 ## IMEについて
