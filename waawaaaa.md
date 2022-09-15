@@ -5,6 +5,8 @@ https://wiki.archlinux.org/title/Systemd/User#Environment_variables
 
 `man systemd-environment-d-generator`
 
+version 233 以降のsystemdは`~/.config/environment.d`を参照するらしい．https://wiki.gnome.org/Initiatives/Wayland/SessionStart
+
 
 ## IMEについて
 fcitxはIMEのinterfaceで実際に日本語変換をするのはmozcやskkがおこなう．
