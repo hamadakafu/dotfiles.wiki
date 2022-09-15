@@ -1,3 +1,11 @@
+## 環境変数
+user毎のglobalな環境変数の設定は`~/.config/environment.d/`にて行う.
+
+https://wiki.archlinux.org/title/Systemd/User#Environment_variables
+
+`~/.pam_environment`はおしまい
+
+
 ## IMEについて
 fcitxはIMEのinterfaceで実際に日本語変換をするのはmozcやskkがおこなう．
 
