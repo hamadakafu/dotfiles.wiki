@@ -1,3 +1,14 @@
+# いろいろ
+
+## AppImage
+AppImageで配布しているツールがいくつかあるので使っている．
+
+`~/Applications/`にAppImageファイルを設置するらしい．
+
+appimagetoolupdateでAppImageファイルをアップデートできるらしいが，対応していないAppImageもある...
+
+使用感は悪い
+
 ## xremap
 いろいろ試した結果，hostでxremapを走らせてほかは何もしないのがvmとも相性いいことがわかった．
 
