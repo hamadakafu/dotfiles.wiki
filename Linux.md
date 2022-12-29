@@ -1,5 +1,3 @@
-# いろいろ
-
 # AppImage
 AppImageで配布しているツールがいくつかあるので使っている．
 
@@ -87,23 +85,40 @@ input type:keyboard {
 ```
 
 # IME
+fcitxはIMEのinterfaceで実際に日本語変換をするのはmozcやskkがおこなう．
 
 ## fcitx
-`fcitx-im fcitx-configtool fcitx-mozc`を入れる．
-
-fcitx-configtoolのinput methodにmozcがあるので追加してreboot．
+```
+sudo apt update
+sudo apt install fcitx5 fcitx-mozc
+```
+input methodにmozcがあるので追加．
 
 デフォルトはctrl+spaceでIMEを切り替える
 
-### On Wayland
-fcitx5がwaylandに対応しているので追加する．
+以下を環境変数として設定するとIMEが使えるようになるがこれはなに?
+```
+# DefaultImModuleは多分いらない
+# export DefaultImModule=fcitx
+export GTK_IM_MODULE=fcitx
+export QT_IM_MODULE=fcitx
+export XMODIFIERS="@im=fcitx"
+```
+
 ubuntu 20.04の場合はrepositoryの追加が必要．
 ```
 sudo add-apt-repository ppa:ikuya-fruitsbasket/fcitx5
-sudo apt update
-sudo apt install fcitx5 fcitx-mozc
 ```
 
 # font
 archの場合日本語フォントが入っていないので文字化けするが，
 adobe-source-hoge-hoge-jpを入れとくと何故かいける
+
+# 環境変数
+user毎のglobalな環境変数の設定は`~/.config/environment.d/`にて行う.
+
+https://wiki.archlinux.org/title/Systemd/User#Environment_variables
+
+`man systemd-environment-d-generator`
+
+version 233 以降のsystemdは`~/.config/environment.d`を参照してくれる．https://wiki.gnome.org/Initiatives/Wayland/SessionStart
