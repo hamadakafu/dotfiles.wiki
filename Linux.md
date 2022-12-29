@@ -1,6 +1,6 @@
 # いろいろ
 
-## AppImage
+# AppImage
 AppImageで配布しているツールがいくつかあるので使っている．
 
 `~/Applications/`にAppImageファイルを設置するらしい．
@@ -9,7 +9,37 @@ appimagetoolupdateでAppImageファイルをアップデートできるらしい
 
 使用感は悪い
 
+# docker(rootless)
+## install
+
+rootlessのdockerのinstallはscriptで行う．
+updateする方法は再インストールするのが無難っぽい．
+
+install scriptがすることは2つで~/.config/systemd/以下に新しくserviceファイルを設置することと必要なバイナリを~/bin/以下に設置すること．
+
+設置したserviceファイルは確認したほうがいい，
+Environmentに嫌なPATHの設定をしてたりする．
+
+## config
+$HOME/.config/docker/daemon.jsonでdeamonに関する設定を行う．
+例えばfeaturesのbuildkitを使いたかったらdaemon.jsonに指定する．
+たまに内部のDNSがおかしかったりするのでdnsを追加しても良い．
+```
+{
+  "features": {
+    "buildkit": true
+  },
+  "dns": [
+    "8.8.8.8",
+    "8.8.4.4"
+  ]
+}
+```
+
+
+# key remap
 ## xremap
+いい感じ
 いろいろ試した結果，hostでxremapを走らせてほかは何もしないのがvmとも相性いいことがわかった．
 
 ## udev
@@ -26,6 +56,7 @@ sudo udevadm trigger # /etc/udev/hwdb.binをロード
 ```
 
 ## X11
+微妙
 `/etc/x11/xorg.conf.d/hgeof.conf`
 ```
 Section "InputClass"
